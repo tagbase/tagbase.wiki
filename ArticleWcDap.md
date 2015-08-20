@@ -1,8 +1,6 @@
-
-
 # Introduction #
 
-This page shares some of our experiences in working with the software suite of [Wildlife Computers](http://www.wildlifecomputers.com/downloads.aspx), and namely DAP and GPE. This only serves as an practical guide to using their software, so you should refer to their documentation or customer service for detailed operations. You should also understand that manufacturers like Wildlife Computers has a rapid update/ release cycle on their software, and it is likely we lag behind in catching up with all their changes. We encourage you leaving us wiki comments at this page to help improve our collective experience in working with the software. Lastly, we are not advocating for any tag manufacturers, but rather we have yet to explore the many other options/ software, most of which are not free or easily accessible over the web.
+This page shares some of our experiences in working with the desktop software suite of [Wildlife Computers](http://www.wildlifecomputers.com/downloads.aspx), and namely DAP and GPE. This only serves as an practical guide to using their software, so you should refer to their documentation or customer service for detailed operations. You should also understand that manufacturers like Wildlife Computers has a rapid update/ release cycle on their software, and it is likely we lag behind in catching up with all their changes. We encourage you leaving us wiki comments at this page to help improve our collective experience in working with the software. Lastly, we are not advocating for any tag manufacturers, but rather we have yet to explore the many other options/ software, most of which are not free or easily accessible over the web.
 
 # Details #
 
@@ -14,11 +12,11 @@ This page shares some of our experiences in working with the software suite of [
 
   * If you want to apply a filter, via specific PTT IDs (Argos platform transmitter IDs), you will need to click on "Filter" and fill out a form **before** you drag-and-drop.
 
-![http://tagbase.googlecode.com/svn/trunk/images/WcDap1.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcDap1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/WcDap1.jpg)
 
   * "Export Decoded Data" in the "File" menu will allow you to export all the data from multiple tag into a single set of .csv files. This set will be used as inputs for import into Tagbase. Note at this stage, no geolocations are available.
 
-![http://tagbase.googlecode.com/svn/trunk/images/WcDap2.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcDap2.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/WcDap2.jpg)
 
   * If you open any one of the many .csv files, you will find "DeployID" and it is essentially the PTT IDs. In the absence of a PTT ID for an archival tag, the tag serial number is used for both "DeployID" and "PTT" data columns.
 
@@ -38,7 +36,7 @@ There are 2 ways to invoke GPE:
 
   * Through the menu bar of DAP Processor ("Tag" > "Light Level Global Position Estimator")
 
-![http://tagbase.googlecode.com/svn/trunk/images/WcDap3.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcDap3.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/WcDap3.jpg)
 
   * From the list, select a tag to process or choose "All" for automatic processing. Wait until processing is completed. Make any "expert" adjustments in discarding light curves or changing processing parameters where appropriate (you will have to consult Wildlife Computers documentation/ customer service for assistance).
 
@@ -52,20 +50,20 @@ There are 2 ways to invoke GPE:
 
   * If your "`LightLoc.csv`" file has data for more than one tag, choose from the list which one to process:
 
-![http://tagbase.googlecode.com/svn/trunk/images/WcGpe1.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcGpe1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/WcGpe1.jpg)
 
   * Save the results, "File" > "Save" as a .wcg2 file to your preferred location for later use
 
   * Export the results back to a "`LightLoc.csv`" via "File" > "Export results in CSV format". This will overwrite your existing "`LightLoc.csv`"
 
-![http://tagbase.googlecode.com/svn/trunk/images/WcGpe2.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcGpe2.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/WcGpe2.jpg)
 
 
 ## Utilizing Kalman filter/ Trackit interfaces in GPE ##
 
   * If you decide to run any **Kalman filter/ Trackit analysis**, proceed to do so via the "File" menu. Save & export after estimation is completed.
 
-  * The Kalman filter/ Trackit analysis is powered by open-source libraries authored by Anders Nielsen, Chi Hin Lam and John Sibert, and provided by the [Pelagic Fisheries Research Program](http://www.soest.hawaii.edu/PFRP/).
+  * The Kalman filter/ Trackit analysis is powered by open-source libraries authored by Anders Nielsen, Chi Hin Lam and John Sibert, and provided by the [Pelagic Fisheries Research Program and Large Pelagics Research Center](http://positioning.github.io).
 
   * We recommend the following papers and references therein for a more complete understanding of the methods and assumptions needed to best utilize this type of analysis.
 
@@ -73,11 +71,7 @@ There are 2 ways to invoke GPE:
   1. [Ukfsst](http://www.soest.hawaii.edu/PFRP/reprints/lam_nielsen_sibert.pdf) - Lam, Chi H., Anders Nielsen, and John R. Sibert, 2008. Improving light and temperature based geolocation by unscented Kalman filtering. Fisheries Research, 91: 15-25
   1. [Kftrack](http://www.soest.hawaii.edu/PFRP/reprints/sibert_horizontal.pdf) Sibert, J.R., Musyl, M.K., Brill, R.W., 2003. Horizontal movements of bigeye tuna (Thunnus obesus) near Hawaii determined by Kalman filter analysis of archival tagging data. Fisheries Oceanography, 12(3):141-151.
 
-  * Download the packages here:
-> #### http://www.nielsensweb.org/trackit/ ####
-> #### http://www.nielsensweb.org/ukfsst/ ####
-
-
+  
 ## Importing multiple tags from DAP into Tagbase ##
 
 ```
@@ -92,7 +86,7 @@ for now if you are using DAP to process multiple archival tags.
 
   * Therefore, as mentioned above, for an archival tag, you should enter the tag serial number in both `TagCode` and `TagPTTID`.
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportJob4.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportJob4.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/ImportJob4.jpg)
 
   * The Wildlife Computers DAP processing workflow has changed between different releases of DAP versions (2 & 3). At any point in time, you **should keep only 1 most-updated copy** of the "`LightLoc.csv`" file for each tag, especially when you perform any geolocation processing with GPE.
 
@@ -109,8 +103,8 @@ If that happens, you are likely not getting the full suite of DAP .csv outputs.
 
 | **Strategy** | **Workflow in DAP** | **Any Geolocation Processing with GPE?** | **File Organization** | **Batch import job file (e.g _TagbaseBatchJob.xls_) entry** | **Example Screenshot** |
 |:-------------|:--------------------|:-----------------------------------------|:----------------------|:------------------------------------------------------------|:-----------------------|
-|1.            | 1 tag at a time, with organized Argos messages e.g. `ArgosDS-Tag1.txt`... `ArgosDS-Tag3.txt`. Tag setup files (.htm) are also included | Yes; with updated `Tag1-LightLoc.csv`... `Tag3-LightLoc.csv`; or GPE results are saved and written into `-Locations.csv` | Each tag has its own folder, and updated `LightLoc.csv` files overwrite original DAP output | 3 entries from `Tag1*.csv` ... `Tag3*.csv`                  | [Screenshot A](http://tagbase.googlecode.com/svn/trunk/images/WcDapA.jpg) |
-|2.            | All tags in 1 file with merged Argos messages e.g. `ArgosDS-AllTags.txt`. Tag setup files (.htm) are also included | Yes; same as above                       | One set of DAP outputs  in a folder, along with 3 `LightLoc.csv` files | 3 entries for `AllTags*.csv` + 3 entries for `Tag1-LightLoc.csv`... `Tag3-LightLoc.csv` | [Screenshot B](http://tagbase.googlecode.com/svn/trunk/images/WcDapB.jpg) |
+|1.            | 1 tag at a time, with organized Argos messages e.g. `ArgosDS-Tag1.txt`... `ArgosDS-Tag3.txt`. Tag setup files (.htm) are also included | Yes; with updated `Tag1-LightLoc.csv`... `Tag3-LightLoc.csv`; or GPE results are saved and written into `-Locations.csv` | Each tag has its own folder, and updated `LightLoc.csv` files overwrite original DAP output | 3 entries from `Tag1*.csv` ... `Tag3*.csv`                  | [Screenshot A](https://github.com/tagbase/tagbase/wiki/images/WcDapA.jpg) |
+|2.            | All tags in 1 file with merged Argos messages e.g. `ArgosDS-AllTags.txt`. Tag setup files (.htm) are also included | Yes; same as above                       | One set of DAP outputs  in a folder, along with 3 `LightLoc.csv` files | 3 entries for `AllTags*.csv` + 3 entries for `Tag1-LightLoc.csv`... `Tag3-LightLoc.csv` | [Screenshot B](https://github.com/tagbase/tagbase/wiki/images/WcDapB.jpg) |
 
 ```
 Important!!! -
@@ -124,12 +118,18 @@ during the import, leading to duplicating data records if prior contents are pre
 
 #### Screenshot A - Keeping things simple, processing 1 tag at a time ####
 
-> ![http://tagbase.googlecode.com/svn/trunk/images/WcDapA.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcDapA.jpg)
+> ![](https://github.com/tagbase/tagbase/wiki/images/WcDapA.jpg)
 
 #### Screenshot B - Mixed processing, with additional files for GPE positions ####
 
-> ![http://tagbase.googlecode.com/svn/trunk/images/WcDapB.jpg](http://tagbase.googlecode.com/svn/trunk/images/WcDapB.jpg)
+> ![](https://github.com/tagbase/tagbase/wiki/images/WcDapB.jpg)
 
   * **Remember**, for the time-at-depth or time-at-temperature data to display properly, you will need to supply all your setup .htm files as part of the DAP processing workflow.
 
   * In case you did not do that, you can specify the .htm setup file or provide the `BinSampleInterval`, `BinID_Depth` and `BinID_Temperature` for each new tag to import to Tagbase when preparing the import job file. See **[here](ArticleImport#for_Wildlife_Computers_PAT_tags_(Orange).md)** for details how you can do that.
+
+# Wildlife Computers data portal #  
+  
+With the release of WC's online [data portal](http://my.wildlifecomputers.com), we don't have instructions yet as to the possibility of connecting to their portal. We will try our best to support their new format when better documentation is available. However files (*.csv) can be downloaded via `Download` on their data portal and proceed the same way as described above.  
+
+![](https://github.com/tagbase/tagbase/wiki/images/WcDataPortal.jpg)

@@ -1,5 +1,3 @@
-
-
 # Abbreviations #
 
 ## Manufacturers/ Tags ##
@@ -11,6 +9,7 @@
   * SPOT: smart-position only tags (Wildlife Computers)
   * FastGPS: Fast-loc GPS (global positioning system) tag configuration (Wildlife Computers)
   * WC: Wildlife Computers
+  * DS: Desert Star
 
 ## Details for Wildlife Computers only ##
 

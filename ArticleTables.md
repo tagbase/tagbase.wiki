@@ -43,6 +43,14 @@ Here are the main groups of table that your data and metadata reside. This is us
   * `Proc_WC_Observations` - a normalized table to hold various pieces of Wildlife Computers DAP information. Used in conjunction with `WC_ObservationTypes`
   * `WC_ObservationTypes` - contains description of ID fields used in Wildlife Computers DAP output csv e.g `MinMaxTemp`; `LightLocs`. Extra fields that are not in WC-AMP
   * `InterpolatedTimes` - contains interpolated Wildlife Computers location solar event times
+ 
+```
+Tips -
+WC DAP software output many pieces of information that may not be routinely
+used by most users. They are stored by Tagbase in the table, Proc_WC_Observations. 
+Refer to the table, WC_ObservationTypes to see what
+are being stored.
+```
 
 ## Desert Star ##
 
@@ -53,14 +61,7 @@ Here are the main groups of table that your data and metadata reside. This is us
   * `Proc_DS_Observations` - table with normalized table to hold various pieces of Desert Star SeaTag observations
   * `DS_ObservationTypes` - table with description of ID fields used in Desert Star SeaTag. Mainly HRA data    
   * `DS_MeasurementRates` - table with measurement rates of different SeaTag packets, depending on sampling rate of data acquistion 
-  
-```
-Tips -
-WC DAP software output many pieces of information that may not be routinely
-used by most users. They are stored by Tagbase in the table, Proc_WC_Observations. 
-Refer to the table, WC_ObservationTypes to see what
-are being stored.
-```
+ 
 
 ## Support tables ##
   * `SpotArgosAccuracyDefinition` - contains location class information
