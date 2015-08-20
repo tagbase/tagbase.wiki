@@ -1,4 +1,7 @@
-Welcome to the What's New page for Project Tagbase. Here you'll find descriptions of our latest and exciting improvements.
+Welcome to the What's New page for Tagbase. Here you'll find descriptions of our latest and exciting improvements.
+
+# August 2015 #
+Successful migration to Github! Farewell Google Code. We will upload a new update soon.
 
 # August 2014 #
 
