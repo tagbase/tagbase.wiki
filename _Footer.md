@@ -1,4 +1,4 @@
-<p align = center>[[images/tagbase-logo3shark.jpg]]
+<p align = center>[[images/tagbase-logo3shark-small.jpg]]
 </p>
 <p align = center>Developed by Vardis Tsontos and Chi Hin Lam (Tim)
 </p>
