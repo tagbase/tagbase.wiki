@@ -23,13 +23,13 @@ This is one of the most exciting integration in Tagbase, with diverse functional
 # Major functionalities #
 
 ![](https://github.com/tagbase/tagbase/wiki/images/mapwindow.jpg)
-
+https://github.com/tagbase/tagbase/wiki/ArticleMap#6-obtaining-satellite-imagery-across-the-internet-1
 ### [[1. Shapefile generation|ArticleMap#1-shapefile-generation-1]]###
 ### [[2. Basic zooming, browsing and layering|ArticleMap#2-basic-zooming-browsing-and-layering-1]] ###
 ### [[3. Labeling or coloring shapefile shapes by their attributes|ArticleMap#3-labeling-or-coloring-shapefile-shapes-by-their-attributes-1]] ###
 ### [[4. Highlighting shapefile shapes with filters|ArticleMap#4-highlighting-shapefile-shapes-with-filters-1]] ###
 ### [[5. Using track positions to query tag data (the Identify Feature button)|ArticleMap#5-using-track-positions-to-query-tag-data]] ###
-### [[6. Obtaining satellite imagery across the Internet|#6-obtaining-satellite-imagery-across-the-internet-1]]###
+### [6. Obtaining satellite imagery across the Internet](https://github.com/tagbase/tagbase/wiki/ArticleMap#6-obtaining-satellite-imagery-across-the-internet-1)###
 ### [[7. Showing data within a temporal window of a satellite image|ArticleMap#7-showing-data-within-a-temporal-window-of-a-satellite-image-1]] ###
 
 ```
