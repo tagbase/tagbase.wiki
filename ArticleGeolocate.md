@@ -4,7 +4,7 @@ You can find out how to install the geolocation packages here: **https://github.
 
 # What you need is to... #
 
-  * Make sure you have the **StarterKit** files.
+  * Make sure you have the **[[StarterKit]]** files.
 
   * Inform yourself with an overview of the geolocation methods:
 
