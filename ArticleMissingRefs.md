@@ -1,10 +1,8 @@
-
-
 # The problem #
 
 When Tagbase first starts up, it hangs on the splash screen and reports an error.
 
-![http://tagbase.googlecode.com/svn/trunk/images/MissingRef1.jpg](http://tagbase.googlecode.com/svn/trunk/images/MissingRef1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/MissingRef1.jpg)
 
   * Close the Microsoft Visual Basic window and click `OK` when prompted to stop the debugger
   * Click `Halt` to stop the code
@@ -22,14 +20,14 @@ This happens when
 
   * You should see something like:
 
-> ` MISSING: Microsoft Excel Object Library 10.0 `
+ ` MISSING: Microsoft Excel Object Library 10.0 `
 
-![http://tagbase.googlecode.com/svn/trunk/images/MissingRef2.jpg](http://tagbase.googlecode.com/svn/trunk/images/MissingRef2.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/MissingRef2.jpg)
 
 
   * Uncheck the missing reference, and replace with (tick) the correct reference from the list (scroll).
 
-![http://tagbase.googlecode.com/svn/trunk/images/MissingRef3.jpg](http://tagbase.googlecode.com/svn/trunk/images/MissingRef3.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/MissingRef3.jpg)
 
   * Click `OK` and you are done!
 
@@ -43,8 +41,8 @@ If you can't find a replacement, it is likely you don't have the plugins install
 
   * You should see something like:
 
-> ` MISSING: MapWinGis Components `
+ ` MISSING: MapWinGis Components `
 
-![http://tagbase.googlecode.com/svn/trunk/images/MissingRef4.jpg](http://tagbase.googlecode.com/svn/trunk/images/MissingRef4.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/MissingRef4.jpg)
 
-Refer to [Plugins Installation](HowToInstallPlugins.md) to install all required plugins.
+Refer to [[Plugins Installation|HowToInstallPlugins]] to install all required plugins.

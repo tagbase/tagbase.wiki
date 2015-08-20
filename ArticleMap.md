@@ -23,7 +23,7 @@ This is one of the most exciting integration in Tagbase, with diverse functional
 # Major functionalities #
 
 ![](https://github.com/tagbase/tagbase/wiki/images/mapwindow.jpg)
-https://github.com/tagbase/tagbase/wiki/ArticleMap#6-obtaining-satellite-imagery-across-the-internet-1
+
 ### [[1. Shapefile generation|ArticleMap#1-shapefile-generation-1]]###
 ### [[2. Basic zooming, browsing and layering|ArticleMap#2-basic-zooming-browsing-and-layering-1]] ###
 ### [[3. Labeling or coloring shapefile shapes by their attributes|ArticleMap#3-labeling-or-coloring-shapefile-shapes-by-their-attributes-1]] ###
@@ -118,7 +118,7 @@ _You make the necessary selections from left to right:_
   * **Show All Shapes (the _Spectacles_ icon)** - make all shapes in a shapefile visible
 
 ## 5. Using track positions to query tag data ##
-> _When you display a track as a shapefile with the following fields/ attributes (`TagID`, `DateTime`), Tagbase is able to look up the tag data that accompanies the waypoint of a track. To do so,_
+_When you display a track as a shapefile with the following fields/ attributes (`TagID`, `DateTime`), Tagbase is able to look up the tag data that accompanies the waypoint of a track. To do so,_
   * Click on the **Identify Feature** button
   * Click on a point or do a click-and-drag to window a selection of points
   * A plot form will appear according to your selection of a point/ points
