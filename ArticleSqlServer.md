@@ -10,21 +10,21 @@ For the Express version, we recommend installing the "Database and Management To
 Tagbase is currently ported to SQL Server 2008. For backward compatibility to Server 2005, contact us at `<tagbase.org@gmail.com>` for further assistance.
 
 Download the correct files for:
-  1. **[SQL Server 2008 R2](http://tagbase.googlecode.com/svn/trunk/files/TagBase4_3SqlServer2008R2.zip)**
-  1. **[SQL Server 2008 R1](http://tagbase.googlecode.com/svn/trunk/files/TagBase4_3SqlServer2008.zip)**
-  1. **[Sample tag files](http://tagbase.googlecode.com/svn/trunk/files/tagfiles.zip)**
+  1. **[SQL Server 2008 R2](http://raw.githubusercontent.com/tagbase/tagbase/master/files/TagBase4_3SqlServer2008R2.zip)**
+  1. **[SQL Server 2008 R1](http://raw.githubusercontent.com/tagbase/tagbase/master/files/TagBase4_3SqlServer2008.zip)**
+  1. **[Sample tag files](http://raw.githubusercontent.com/tagbase/tagbase/master/files/tagfiles.zip)**
 
 
 And follow the instructions here to set up your SQL server:
 
-  * **[Tagbase SQL Server Setup Instructions](http://tagbase.googlecode.com/svn/trunk/docs/QuickMgmtSqlServerTagbase.pdf)**
+  * **[Tagbase SQL Server Setup Instructions](http://raw.githubusercontent.com/tagbase/tagbase/master/docs/QuickMgmtSqlServerTagbase.pdf)**
 
 
 # Troubleshoot #
 
   * Depending on your Windows operating systems, you might have difficulty in **`Attach`** the `Tagbase.mdf` and `Tagbase_log.ldf` files in the SQL Server Management Studio, due to permission issues.
   * When that happens, you can copy these two files into the data folder of the SQL server data directory, such as:
-> > `C:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA`
+  `C:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA`
   * **Tagbase** will now show up in the `ObjectExplorer` as `Read-Only`
   * Right-click on it, select `Properties` > `Options` > scroll down to `State`
   * Set "_False_" to the option `Database Read-Only`
