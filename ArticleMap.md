@@ -1,5 +1,3 @@
-
-
 # Introduction #
 
 This is one of the most exciting integration in Tagbase, with diverse functionalities from shapefile generation, oceanographic data download to interactive data lookup. We are actively gathering comments on what other capabilities we should add or expand.
@@ -24,15 +22,15 @@ This is one of the most exciting integration in Tagbase, with diverse functional
 
 # Major functionalities #
 
-![http://tagbase.googlecode.com/svn/trunk/images/mapwindow.jpg](http://tagbase.googlecode.com/svn/trunk/images/mapwindow.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/mapwindow.jpg)
 
-### [1. Shapefile generation](ArticleMap#1._Shapefile_generation.md) ###
-### [2. Basic zooming, browsing and layering](ArticleMap#2._Basic_zooming,_browsing_and_layering.md) ###
-### [3. Labeling or coloring shapefile shapes by their attributes](ArticleMap#3._Labeling_or_coloring_shapefile_shapes_by_their_attributes.md) ###
-### [4. Highlighting shapefile shapes with filters](ArticleMap#4._Highlighting_shapefile_shapes_with_filters.md) ###
-### [5. Using track positions to query tag data (the Identify Feature button)](ArticleMap#5._Using_track_positions_to_query_tag_data.md) ###
-### [6. Obtaining satellite imagery across the Internet](ArticleMap#6._Obtaining_satellite_imagery_across_the_Internet.md) ###
-### [7. Showing data within a temporal window of a satellite image](ArticleMap#7._Showing_data_within_a_temporal_window_of_a_satellite_image.md) ###
+### [[1. Shapefile generation|ArticleMap#1-shapefile-generation-1]]###
+### [[2. Basic zooming, browsing and layering|ArticleMap#2-basic-zooming-browsing-and-layering-1]] ###
+### [[3. Labeling or coloring shapefile shapes by their attributes|ArticleMap#3-labeling-or-coloring-shapefile-shapes-by-their-attributes-1]] ###
+### [[4. Highlighting shapefile shapes with filters|ArticleMap#4-highlighting-shapefile-shapes-with-filters-1]] ###
+### [[5. Using track positions to query tag data (the Identify Feature button)|ArticleMap#5-using-track-positions-to-query-tag-data]] ###
+### [[6. Obtaining satellite imagery across the Internet|#6-obtaining-satellite-imagery-across-the-internet-1]]###
+### [[7. Showing data within a temporal window of a satellite image|ArticleMap#7-showing-data-within-a-temporal-window-of-a-satellite-image-1]] ###
 
 ```
 Hint - The MapWindow form has tool tips and status bar messages. 
@@ -132,7 +130,7 @@ _You make the necessary selections from left to right:_
 _You make the necessary selections from left to right:_
   * **Pick a Data Product** - from the pull-down menu, choose one of the default products or use `Choose your own` or `Last One used`. When you `Choose your own`, a new form will appear that takes you to a [NOAA ERDDAP](http://coastwatch.pfeg.noaa.gov/erddap/index.html) catalog. Click on any link of a data product (**data**, **graph** or **M**) to make a selection. When the page is loaded completely, click on **Use this** and **Confirm & Close** to inform Tagbase of your satellite product of choice.
 
-![http://tagbase.googlecode.com/svn/trunk/images/Erddap.jpg](http://tagbase.googlecode.com/svn/trunk/images/Erddap.jpg)
+![https://github.com/tagbase/tagbase/wiki/images/Erddap.jpg](https://github.com/tagbase/tagbase/wiki/images/Erddap.jpg)
 
 ```
 Note - Not all products on the NOAA ERDDAP catalog are supported. 
