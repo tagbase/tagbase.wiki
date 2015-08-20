@@ -147,7 +147,7 @@ There are two ways to export:
 
   * We also provide you with a sample configuration for your ODV project. Browse to the 
 
-> `&lt;templates&gt;`
+**&lt;templates&gt;**
 
 **folder and look for this file:**
 
