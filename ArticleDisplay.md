@@ -1,0 +1,52 @@
+
+
+# Introduction #
+
+The Display/Plot forms have pre-set graphs that plot your tag data. A variety of plot forms, along with a specified description of what are being plotted, are accessible through the [Form Navigation Tool](ArticleNavigation.md) > **Plot**. Examples of these plots include:
+
+  1. XY/Time Series
+  1. Histogram
+  1. Bubble Plots
+
+![http://tagbase.googlecode.com/svn/trunk/images/PlotForms3.png](http://tagbase.googlecode.com/svn/trunk/images/PlotForms3.png)
+
+![http://tagbase.googlecode.com/svn/trunk/images/PlotForms2.png](http://tagbase.googlecode.com/svn/trunk/images/PlotForms2.png)
+
+![http://tagbase.googlecode.com/svn/trunk/images/PlotForms1.png](http://tagbase.googlecode.com/svn/trunk/images/PlotForms1.png)
+
+# Our recommendations #
+
+  1. Plot forms are accessible through the [Form Navigation Tool](ArticleNavigation.md) or under **`Forms`** in Access
+  1. Read the description of a form on the [Form Navigation Tool](ArticleNavigation.md) to get an idea of what a form does for you
+  1. Just play around with the forms! Or make new ones on your own, using existing ones as examples if needed.
+
+# Usage tips on using Plot forms #
+
+```
+Troubleshoot -
+Forms sometimes misbehave and don't display properly. When that happens, close all forms and try run this: 
+                            Macros > RestorePlotForms
+A confirmation message will appear after it has completed.
+```
+
+  * When you open a form and MS Access displays the following error message `An error occurred while sending data to the OLE server (the application used to create the object`. Just click **OK**. Nothing has gone wrong; it is just a little glitch in Access.
+
+  * Go through the selection items in the direction from **left** to **right** and click the **Plot** button
+
+  * If you hit the **Plot** button without making any selections on `Date/Time Range`, Tagbase will try plot all the time points.
+
+  * To see the plotted data in a spreadsheet view, double-click anywhere on a graph.
+
+> You can copy the data table to clipboard and paste it in Excel or other software.
+
+![http://tagbase.googlecode.com/svn/trunk/images/PlotTips1.jpg](http://tagbase.googlecode.com/svn/trunk/images/PlotTips1.jpg)
+
+  * To modify the graph properties, right-click anywhere on a graph, and select from the pop-up menu. Graph properties are similar to those in Excel.
+
+![http://tagbase.googlecode.com/svn/trunk/images/PlotTips2.jpg](http://tagbase.googlecode.com/svn/trunk/images/PlotTips2.jpg)
+
+  * To change the X or Y-axis (or gridlines), right-click on an axis (a gridline), and select **Format Axis** from the pop-up menu.
+
+![http://tagbase.googlecode.com/svn/trunk/images/PlotTips3.jpg](http://tagbase.googlecode.com/svn/trunk/images/PlotTips3.jpg)
+
+  * To copy the graph as an object for Excel or Powerpoint, just click on the graph, and press **`Ctrl+C`** or **Edit** > **Copy Chart** from the menu. The data will also be embedded.

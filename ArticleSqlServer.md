@@ -1,0 +1,38 @@
+# Introduction #
+
+Microsoft SQL Server is a enterprise, commerical scale data management system. A free version is available, with up to 10 Gb storage, SQL Server Express can be downloaded from http://www.microsoft.com/express/Database.
+
+For the Express version, we recommend installing the "Database and Management Tools" option, which is the default on their website.
+
+
+# Details #
+
+Tagbase is currently ported to SQL Server 2008. For backward compatibility to Server 2005, contact us at `<tagbase.org@gmail.com>` for further assistance.
+
+Download the correct files for:
+  1. **[SQL Server 2008 R2](http://tagbase.googlecode.com/svn/trunk/files/TagBase4_3SqlServer2008R2.zip)**
+  1. **[SQL Server 2008 R1](http://tagbase.googlecode.com/svn/trunk/files/TagBase4_3SqlServer2008.zip)**
+  1. **[Sample tag files](http://tagbase.googlecode.com/svn/trunk/files/tagfiles.zip)**
+
+
+And follow the instructions here to set up your SQL server:
+
+  * **[Tagbase SQL Server Setup Instructions](http://tagbase.googlecode.com/svn/trunk/docs/QuickMgmtSqlServerTagbase.pdf)**
+
+
+# Troubleshoot #
+
+  * Depending on your Windows operating systems, you might have difficulty in **`Attach`** the `Tagbase.mdf` and `Tagbase_log.ldf` files in the SQL Server Management Studio, due to permission issues.
+  * When that happens, you can copy these two files into the data folder of the SQL server data directory, such as:
+> > `C:\Program Files\Microsoft SQL Server\MSSQL10_50.MSSQLSERVER\MSSQL\DATA`
+  * **Tagbase** will now show up in the `ObjectExplorer` as `Read-Only`
+  * Right-click on it, select `Properties` > `Options` > scroll down to `State`
+  * Set "_False_" to the option `Database Read-Only`
+  * For more information on SQL Server Management Studio, find out [here](http://msdn.microsoft.com/en-us/library/ms174173.aspx)
+
+
+> # Useful links #
+
+  * http://www.ehow.com/video_4982928_using-query-builder-sql-server.html
+  * http://msdn.microsoft.com/en-us/library/hh302874(v=sql.105).aspx
+  * http://www.microsoft.com/en-us/download/details.aspx?id=43690

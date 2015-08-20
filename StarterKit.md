@@ -1,0 +1,189 @@
+
+
+# A Starter Kit to using Tagbase #
+
+We have created a set of simulated data to illustrate how you can utilize Tagbase for your research. Remember the data provided here is **NOT** real, so don't use it for any research/ analysis. Contact us if you want us to assist you in setting up a customized starter kit using your own data.
+
+```
+System Requirements -
+  * Microsoft Access 2000 or above (sorry, we are not supporting Mac/Linux yet)
+  * Microsoft Office 2000 or above (32-bit)
+  * Any zip-supported compression utility, e.g. http://www.7-zip.org/download.html
+```
+
+### Step 1: Download the Starter Kit from  [here](http://code.google.com/p/tagbase/downloads/list) ###
+
+Or follow the link [here](http://tagbase.googlecode.com/files/starterkit.zip)
+
+### Step 2: Download also the latest Tagbase release from our [Downloads](https://code.google.com/p/tagbase/wiki/Downloads) page ###
+
+
+### Step 3: Unzip the files into your disk drive, e.g. C:\Tagbase ###
+
+Make sure you have the following folders and file:
+  * Images
+  * plugins
+  * Shapes
+  * tagfiles
+  * templates
+  * Tagbase.mdb (with the version number in the file name)
+
+### Step 4: Install the plugins by following instructions on the [Plugins Installation](HowToInstallPlugins.md) page ###
+
+Plugins are recommended for Tagbase's full functionality for visualization and data analysis. They do not impact at all the core database features.
+
+  * [Plugins Installation](HowToInstallPlugins.md)
+  * [Handling "Missing References" error](ArticleMissingRefs.md)
+
+### Step 5: Know your data files - preparation for import ###
+
+  * This example includes 1 recovered PAT tags and 1 transmitted PAT tags.
+
+  * The recovered PAT tag has two data streams - a) low resolution, transmitted data (`mytag1.xls`); b) high-resolution archival time series (`mytag1.csv` & `mytag1Archiv.xls`).
+  * Since we want to get data from both data streams (to compare what's lost in the satellite transmission), we will treat this recovered tag as 2 distinct tags belonging to the same fish.
+  * We do this by giving different serial number, or `TagCode` in Tagbase's terminology. Therefore, for the archival data stream, we give 06A9999 as the `TagCode`, and PAT06A9999 for that of the transmitted data stream.
+
+  * The other tag is pretty straightforward, it's a transmitted PAT tag with a serial number or `TagCode` - ABC0719 (`mytag2.xls`).
+
+  * You can refer to **[Preparing for import](ArticlePrepareImport.md)** and **[Working with Wildlife Computers DAP/GPE](ArticleWcDap.md)** for detailed descriptions on what tag output file formats are supported.
+
+### Step 6: Understand the batch job file (.xls) which tells Tagbase what you want to import ###
+
+  * Browse to the following folder: **Tagbase** > **tagfiles** > **simulated**, and open our pre-prepared batch job file, `TagBaseBatchJob.xls`.
+
+  * Open it up and see if you can understand how each record is prepared.
+
+  * Use **[Importing data](ArticleImport.md)** to help you. You can model your own batch job file using this as an example.
+
+![http://tagbase.googlecode.com/svn/trunk/images/ImportJob1.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportJob1.jpg)
+
+### Step 7: Start Tagbase ###
+
+Simply double-click on the `Tagbase.mdb` in `C:\Tagbase`
+
+If you experience errors on startup, make sure you have installed all the plugins and have all the necessary references. See these topics for help:
+
+  * **[Plugins Installation](HowToInstallPlugins.md)**
+  * **[Handling "Missing References" error](ArticleMissingRefs.md)**
+
+We recommend a simplified Trust Center/ Security setting in Office 2007-2013 to enable all macros and plugins. Of course, you can keep the high security features and enable/ disable things every time. Here's a reference to how to change the security options:
+
+  * **[Office Trust Center settings](http://office.microsoft.com/en-us/excel-help/enable-or-disable-macros-in-office-files-HA010354316.aspx)**
+
+### Step 8: Open the batch import form via the `Form Navigation Tool` ###
+
+  * Select `Import` from the **Operation** pull-down list, then
+  * Select `Batch_Import_TagData` from the **Form** pull-down list
+  * Hit the **Go** button
+  * See also **[The Form Navigation Tool](ArticleNavigation.md)**
+
+![http://tagbase.googlecode.com/svn/trunk/images/FormNavigate.jpg](http://tagbase.googlecode.com/svn/trunk/images/FormNavigate.jpg)
+
+### Step 9: Follow the 3-step instructions on the `Batch_Import_TagData` to guide your import. ###
+
+1. Locate the batch job file using the standard Windows Browse-To dialog:
+> `C:\Tagbase\tagfiles\simulated\TagBaseBatchJob.xls`
+
+2. Inspect the records that are loaded
+
+3. Click on a **Fish** button to import
+
+When completed, a message like this will appear.
+
+![http://tagbase.googlecode.com/svn/trunk/images/ImportForm.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportForm.jpg)
+
+### Step 10: Visualize the data using a plot form ###
+
+  * Bring to the foreground, the `Form Navigation Tool` (reopen from `Forms > NavigateForms` if you have closed it)
+  * Select `Plot` from the **Operation** pull-down list, then
+  * Select `Plot_WC_BubbleFreqPDT` from the **Form** pull-down list
+  * Read the **Form Description**
+  * Hit the **Go** button
+  * Select a tag to plot, use **[Display and Graphs](ArticleDisplay.md)** to assist you using the form more effectively.
+
+### Step 11: Interrogate the data using a simple query ###
+
+  * You can start asking "questions" about your data by setting up a query.
+  * Query allows you to pull out specific information by filtering or aggregating (e.g. average/ min/ max)
+  * You can interrogate data from a table and/ an existing query
+  * It is good time to familiarize yourself with the basic terminology of databases. Use **[Abbreviations and Terminology](ArticleTerms.md)** to guide you
+  * See **[Data tables and Relationships](ArticleTables.md)** to understand the data architecture of Tagbase. This will help you find all the information you need to construct your queries
+  * See **[Querying data](ArticleQuery.md)** to start mastering your query techniques
+
+### Step 12: Export data from Tagbase ###
+There are two ways to export:
+  * Using the **[Export Form](ArticleExport.md)**
+  * Using **[native export capabilities of MS Access](ArticleExportNative.md)**
+
+### Step 13: Import geolocation analysis results back into Tagbase ###
+  * Tagging often requires geo-correction of estimated positions of a fish, this is usually done with anlaysis routines in software like **[R](http://www.r-project.org/)**, Matlab etc. One set of popular routines is the Kalman filtering packages in R of [Ukfsst](http://www.soest.hawaii.edu/PFRP/reprints/lam_nielsen_sibert.pdf) and [Trackit](http://www.int-res.com/abstracts/meps/v419/p71-84/), developed by Anders Nielsen, Chi Hin Lam and John Sibert.
+
+  * Wildlife Computers software can also run Ukfsst and Trackit via the GPE2 software (even though the packages are not acknowledged to their original source). See **[Working with Wildlife Computers DAP/GPE](ArticleWcDap.md)** for details. Tagbase will import any results that are saved back to a `LightLoc.csv` file.
+
+  * We recommend using the **[R](http://www.r-project.org/)** implementation where possible, since it is more flexible in terms of getting diagnostics of results and extracting data streams.
+
+  * We also recommend you obtain a good understanding of any geolocation routines, since each of them does have assumptions and caution is needed to correctly intrepret the results. While being able to run geolocation correction with manufactuer software confers convenience, we may become careless in regarding geolocation routines as a push-button operation that requires no evaluation.
+
+  * Refer to **[Running and importing a geolocation analysis](ArticleGeolocate.md)** for a simplified run conducting geolocation analysis with [Trackit](http://www.int-res.com/abstracts/meps/v419/p71-84/) and importing the results back to Tagbase.
+
+### Step 14: Interact with track and tag data on a map ###
+
+  * You can interact with your tag data whenever you have track data.
+
+  * With **[Integrated Mapping](ArticleMap.md)** in Tagbase, you can extract and visualize data based on 1 or multiple positions.
+
+  * Satellite imagery snapshots can also be downloaded across the web, on the fly to be viewed along with your data
+
+### Step 15: Working with Ocean Data View (ODV) to visualize data export from Tagbase ###
+
+  * Tagbase **[exports](ArticleExport.md)** data as a plain text file (`OdvArc.txt` and `OdvWC.txt`) that can be read directly by [Ocean Data View](http://odv.awi.de).
+
+  * You can find an example exported file here:
+> `C:\Tagbase\tagfiles\simulated\export\`
+
+  * You can download Ocean Data View [here](http://odv.awi.de/en/software/download/). We prefer ODV3 over the newer version for its simpler and more logical interface, although Tagbase's export can be utilized by all versions.
+
+  * From Windows Explorer, you can drag-n-drop a `OdvArc.txt` into an opened ODV window, or simply onto its desktop icon.
+
+  * Data will be automatically imported. You can start using ODV right away. Refer to  [documentation](http://odv.awi.de/en/documentation/) for details.
+
+  * We also provide you with a sample configuration for your ODV project. Browse to the 
+
+&lt;templates&gt;
+
+**folder and look for this file:**
+
+> `C:\Tagbase\templates\std.cfg` for ODV3,
+
+> or
+
+> `C:\Tagbase\templates\DefaultView.xview` for ODV4
+
+  * Load these configuration files from ODV via the menu bar:
+
+> `Configuration` > `Load Configuration` > Browse to `std.cfg` to load
+
+> or
+
+> `View` > `Load View` > Browse to `DefaultView.xview` to load
+
+![http://tagbase.googlecode.com/svn/trunk/images/odv.png](http://tagbase.googlecode.com/svn/trunk/images/odv.png)
+
+### Step 16: Delete data from a tag in Tagbase ###
+
+  * Via **[The Form Navigation Tool](ArticleNavigation.md)** (`Forms` > `NavigateForms`), select `Delete` from the **Operation** pull-down list
+  * Select `Delete_TagData` from the **Form** pull-down list.  Hit **Go**.
+  * As always, read the on-screen **Instructions**
+  * Show records through selecting through items in the list boxes
+  * Click to highlight a particular tag in **Dataset Summary Information** for deletion
+  * Use Ctrl- or Shift- click to select multiple tags
+  * Hit the garbage can button to delete
+
+![http://tagbase.googlecode.com/svn/trunk/images/DeleteForm.jpg](http://tagbase.googlecode.com/svn/trunk/images/DeleteForm.jpg)
+
+```
+Tips - this Delete form only removes tag data. If you wish to delete 
+also the metadata and data of an individual fish, you will need to 
+manually (or via a query) delete them in the FishInfo table.
+```
+
