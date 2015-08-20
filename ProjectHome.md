@@ -12,7 +12,7 @@ Highlights of Tagbase include:
   * extensive plotting capabilities, and
   * flexible export of tag data to other applications for further analysis.
 
-![http://tagbase.googlecode.com/svn/trunk/images/workflow.jpg](http://tagbase.googlecode.com/svn/trunk/images/workflow.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/workflow.jpg)
 
 ## Our philosophy ##
 
@@ -37,20 +37,19 @@ Also check out our overview presentation [https://docs.google.com/present/view?i
   * Microsoft Access 2000 or above (_sorry, we are not supporting Mac/Linux yet_)
   * Microsoft Office 2000 or above
   * Any zip-supported compression utility, e.g. [7zip](http://www.7-zip.org/download.html)
-  * Go to our [Downloads](Downloads.md) page and get the latest release
-  * Refer to [Notes for Plugins Installation](HowToInstallPlugins.md)
+  * Go to our [[Downloads|Downloads]] page and get the latest release
+  * Refer to [[Notes for Plugins Installation|HowToInstallPlugins]]
 
-### [Download yours here](Downloads.md) ###
+### [[Download yours here|Downloads]] ###
 
 
 ## Getting help ##
 
-  * You can download the basic documentation [here](http://tagbase.googlecode.com/svn/trunk/docs/TagBase.pdf).
-  * Our [Wiki](https://code.google.com/p/tagbase/wiki/Articles) help pages on this site are being updated, so please be patient with us!
+  * You can download the basic documentation [here](http://raw.githubusercontent.com/positioning/kalmanfilter/master/docs/TagBase.pdf).
 
 ## Contact us ##
 
-Feel free to contact us at `<tagbase.org@gmail.com>` for any comments or questions, or leave us a comment on WishList or [Issues](https://code.google.com/p/tagbase/issues) on this site. We look forward to getting feedback and suggestions for any improvements to the on-going development of Tagbase.
+Feel free to contact us at `<tagbase.org@gmail.com>` for any comments or questions, or leave us a comment on [Issues](https://github.com/tagbase/tagbase/issues) on this site. We look forward to getting feedback and suggestions for any improvements to the on-going development of Tagbase.
 
 #### _About_ ####
 > `This project is developed by Vardis Tsontos and Chi Hin Lam (Tim)`
