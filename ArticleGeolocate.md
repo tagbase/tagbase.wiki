@@ -8,7 +8,7 @@ You can find out how to install the geolocation packages here: **https://github.
 
   * Inform yourself with an overview of the geolocation methods:
 
-> http://www.soest.hawaii.edu/PFRP/nov07mtg/nielsen.pdf
+  http://www.soest.hawaii.edu/PFRP/nov07mtg/nielsen.pdf
 
   * Refer to **[PFRP Trackit Workshop materials](http://docs.google.com/leaf?id=0BwcYza_M2AiqZmVjNDBhYzgtMzBlZi00OTQ1LWE3NDAtNzRiYjhmYmJiOTEw&hl=en)** for more detailed tutorials
 

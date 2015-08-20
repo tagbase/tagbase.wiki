@@ -1,5 +1,3 @@
-
-
 # Overview #
 
 ## 5 steps to import tag data ##
@@ -18,7 +16,7 @@ Of course, we do love our birds, turtles, jellyfish, and yes, whales and dolphin
 
 ## For the impatient ones, a quick guide to Tagbase import ##
 
-http://tagbase.googlecode.com/svn/trunk/docs/TagBaseQuickImport.ppt
+https://github.com/tagbase/tagbase/wiki/docs/TagBaseQuickImport.ppt
 
 # Step 1 - Setting up the batch job file (.xls) from the Excel template #
 
@@ -31,7 +29,7 @@ If you work with Office 2007 and above, make sure you save in the
 Excel 97-2003 format (.xls).
 ```
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportJob1.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportJob1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/ImportJob1.jpg)
 
 ### General principle ###
 
@@ -45,15 +43,13 @@ For each tag you import, make sure you have the following Essential fields (Yell
 
   * `Filename` - This is the filename of the file you are importing (e.g. `bluefin1.csv`). Include the file extension (.csv, .xls, or a wildcard - see below for a set of Wildlife Computers DAP output files).
 
-The following table summarizes the supported specifications in the `Filename` field, for an example data file (<C:\Data\2008\NAtl\tuna\bluefin1.csv>):
-| **Filename** | **What this means** | **Disk location of your batch job file, TagbaseBatchJob.xls** |
-|:-------------|:--------------------|:--------------------------------------------------------------|
-| C:\Data\2008\NAtl\tuna\bluefin1.csv | A full file path is specified | The job file can reside in any folder in your computer        |
-| bluefin1.csv | Since only a file name is provided, it indicates the job file is found in the same folder | C:\Data\2008\NAtl\tuna\TagbaseBatchJob.xls                    |
-| 2008\NAtl\tuna\bluefin1.csv | The data file location is relative to that of the job file | C:\Data\TagbaseBatchJob.xls                                   |
+  * The following table summarizes the supported specifications in the `Filename` field, for an example data file (`C:\Data\2008\NAtl\tuna\bluefin1.csv`):
 
-<a href='Hidden comment: 
-'></a>
+| Filename| What this means | Disk location of your batch job file, `TagbaseBatchJob.xls`|
+|:-------------|:--------------------|:--------------------------------------------------------------|
+| `C:\Data\2008\NAtl\tuna\bluefin1.csv` | A full file path is specified | The job file can reside in any folder in your computer|
+| `bluefin1.csv` | Since only a file name is provided, it indicates the job file is found in the same folder | `C:\Data\2008\NAtl\tuna\TagbaseBatchJob.xls`|
+| `2008\NAtl\tuna\bluefin1.csv` | The data file location is relative to that of the job file | `C:\Data\TagbaseBatchJob.xls`|
 
 ```
 Tips - For a set of Wildlife Computer DAP (.csv) output files, 
@@ -131,7 +127,7 @@ Tagbase will try to gather information for these three fields.
 Therefore you can leave these fields blank.
 ```
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportJob2.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportJob2.jpg)
+![https://github.com/tagbase/tagbase/wiki/images/ImportJob2.jpg](https://github.com/tagbase/tagbase/wiki/images/ImportJob2.jpg)
 
 ```
 Tips -
@@ -165,7 +161,7 @@ All the binning schemes can be specified in **`WC_BinInfo`** table in the follow
   1. In **`Tables`**, double-click to open the **`WC_BinInfo`** table
   1. Modify or add binning schemes are explained below
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportBins.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportBins.jpg)
+![https://github.com/tagbase/tagbase/wiki/images/ImportBins.jpg](https://github.com/tagbase/tagbase/wiki/images/ImportBins.jpg)
 
   * `BinID` - Unique ID for a particular scheme. By convention, `BinID` < 100 is used for depth, `BinID` > 100 for temperature. The above example, showed two schemes of 12 bins (`BinID` = 1 for depth and `BinID` = 100 for temperature).
   * `BinMin`, `BinMax` - fill in the physical values for a specific bin (1-12)
@@ -177,4 +173,4 @@ All the binning schemes can be specified in **`WC_BinInfo`** table in the follow
   1. You can browse from the [Form Navigation Tool](ArticleNavigation.md) > Import > Batch\_Import\_TagData or locate it under **`Forms`**
   1. Follow the instructions on the form to import - which direct you to locate the job file and initiate import
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportBatch.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportBatch.jpg)
+![https://github.com/tagbase/tagbase/wiki/images/ImportBatch.jpg](https://github.com/tagbase/tagbase/wiki/images/ImportBatch.jpg)
