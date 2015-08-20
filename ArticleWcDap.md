@@ -128,7 +128,8 @@ during the import, leading to duplicating data records if prior contents are pre
 
   * In case you did not do that, you can specify the .htm setup file or provide the `BinSampleInterval`, `BinID_Depth` and `BinID_Temperature` for each new tag to import to Tagbase when preparing the import job file. See **[here](ArticleImport#for_Wildlife_Computers_PAT_tags_(Orange).md)** for details how you can do that.
 
-# Wildlife Computers data portal #  
+
+# Wildlife Computers data portal #
   
 With the release of WC's online [data portal](http://my.wildlifecomputers.com), we don't have instructions yet as to the possibility of connecting to their portal. We will try our best to support their new format when better documentation is available. However files (*.csv) can be downloaded via `Download` on their data portal and proceed the same way as described above.  
 
