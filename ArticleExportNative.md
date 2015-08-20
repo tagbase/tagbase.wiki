@@ -12,4 +12,4 @@ Access offers many export capabilities to Excel or as plain text files. You can 
   1. Continue to select an export type (**`Save As type`** in older Access versions)
   1. Make sure you specify the file name and location before you click **Save** or **Ok**
 
-![http://tagbase.googlecode.com/svn/trunk/images/Export1.jpg](http://tagbase.googlecode.com/svn/trunk/images/Export1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/Export1.jpg)
