@@ -1,4 +1,6 @@
-## Plugins are _OPTIONAL_. The core functions of Tagbase will work without any of them ##
+## Plugins are _OPTIONAL_. ##
+
+###Core functionalities of Tagbase will work without any of them ###
 
 If you decide to bypass the plugins, refer to [here](ArticleMissingRefs.md) to remove the missing references from the database, which are the following:
 
@@ -55,9 +57,9 @@ For a Windows 7 (64-bit) system, your steps are as follows:
 
 `regsvr32.exe "C:\MapWindow\MapWinGIS.ocx"`
 
-## 3. `XtrFun.dll` (Only for 32-bit Windows and Office) ##
-#### http://www.xlxtrfun.com/XlXtrFun/XlXtrFun.htm ####
-#### Purpose - Curve-fitting, interpolation of 2-dimensional and 3-dimensional data ####
+#### 3. `XtrFun.dll` (Only for 32-bit Windows and Office) ####
+###### http://www.xlxtrfun.com/XlXtrFun/XlXtrFun.htm ######
+###### Purpose - Curve-fitting, interpolation of 2-dimensional and 3-dimensional data ######
 
 Move/Copy to location - `C:\Windows\System32`
 
