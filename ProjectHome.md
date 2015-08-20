@@ -45,11 +45,11 @@ Also check out our overview presentation [https://docs.google.com/present/view?i
 
 ## Getting help ##
 
-  * You can download the basic documentation [here](http://raw.githubusercontent.com/positioning/kalmanfilter/master/docs/TagBase.pdf).
+  * You can download the basic documentation [here](http://raw.githubusercontent.com/tagbase/tagbase/master/docs/TagBase.pdf).
 
 ## Contact us ##
 
 Feel free to contact us at `<tagbase.org@gmail.com>` for any comments or questions, or leave us a comment on [Issues](https://github.com/tagbase/tagbase/issues) on this site. We look forward to getting feedback and suggestions for any improvements to the on-going development of Tagbase.
 
 #### _About_ ####
-> `This project is developed by Vardis Tsontos and Chi Hin Lam (Tim)`
+`This project is developed by Vardis Tsontos and Chi Hin Lam (Tim)`
