@@ -8,11 +8,11 @@ The Display/Plot forms have pre-set graphs that plot your tag data. A variety of
   1. Histogram
   1. Bubble Plots
 
-![http://tagbase.googlecode.com/svn/trunk/images/PlotForms3.png](http://tagbase.googlecode.com/svn/trunk/images/PlotForms3.png)
+![](https://github.com/tagbase/tagbase/wiki/images/PlotForms3.png)
 
-![http://tagbase.googlecode.com/svn/trunk/images/PlotForms2.png](http://tagbase.googlecode.com/svn/trunk/images/PlotForms2.png)
+![](https://github.com/tagbase/tagbase/wiki/images/PlotForms2.png)
 
-![http://tagbase.googlecode.com/svn/trunk/images/PlotForms1.png](http://tagbase.googlecode.com/svn/trunk/images/PlotForms1.png)
+![](https://github.com/tagbase/tagbase/wiki/images/PlotForms1.png)
 
 # Our recommendations #
 
@@ -39,14 +39,14 @@ A confirmation message will appear after it has completed.
 
 > You can copy the data table to clipboard and paste it in Excel or other software.
 
-![http://tagbase.googlecode.com/svn/trunk/images/PlotTips1.jpg](http://tagbase.googlecode.com/svn/trunk/images/PlotTips1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/PlotTips1.jpg)
 
   * To modify the graph properties, right-click anywhere on a graph, and select from the pop-up menu. Graph properties are similar to those in Excel.
 
-![http://tagbase.googlecode.com/svn/trunk/images/PlotTips2.jpg](http://tagbase.googlecode.com/svn/trunk/images/PlotTips2.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/PlotTips2.jpg)
 
   * To change the X or Y-axis (or gridlines), right-click on an axis (a gridline), and select **Format Axis** from the pop-up menu.
 
-![http://tagbase.googlecode.com/svn/trunk/images/PlotTips3.jpg](http://tagbase.googlecode.com/svn/trunk/images/PlotTips3.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/PlotTips3.jpg)
 
   * To copy the graph as an object for Excel or Powerpoint, just click on the graph, and press **`Ctrl+C`** or **Edit** > **Copy Chart** from the menu. The data will also be embedded.
