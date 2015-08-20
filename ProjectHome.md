@@ -22,7 +22,7 @@ Highlights of Tagbase include:
   * To shatter computational barriers and frustrations presented by different file formats
   * To enhance scientific progress by reducing duplication among researchers and "re-inventing the wheel"
   * To jump-start robust data management practices for ensuring long-term survival of datasets,
-  * ... learn more [here](OurVision.md)
+  * ... learn more [[here|OurVision]]
 
 ## See Tagbase in action ##
 
