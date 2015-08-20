@@ -1,5 +1,3 @@
-
-
 # A Starter Kit to using Tagbase #
 
 We have created a set of simulated data to illustrate how you can utilize Tagbase for your research. Remember the data provided here is **NOT** real, so don't use it for any research/ analysis. Contact us if you want us to assist you in setting up a customized starter kit using your own data.
@@ -11,11 +9,11 @@ System Requirements -
   * Any zip-supported compression utility, e.g. http://www.7-zip.org/download.html
 ```
 
-### Step 1: Download the Starter Kit from  [here](http://code.google.com/p/tagbase/downloads/list) ###
+### Step 1: Download the Starter Kit from [here](https://github.com/tagbase/tagbase/raw/master/files/starterkit.zip) ###
 
-Or follow the link [here](http://tagbase.googlecode.com/files/starterkit.zip)
+https://github.com/tagbase/tagbase/raw/master/files/starterkit.zip
 
-### Step 2: Download also the latest Tagbase release from our [Downloads](https://code.google.com/p/tagbase/wiki/Downloads) page ###
+### Step 2: Download also the latest Tagbase release from our [Downloads] page ###
 
 
 ### Step 3: Unzip the files into your disk drive, e.g. C:\Tagbase ###
@@ -28,12 +26,12 @@ Make sure you have the following folders and file:
   * templates
   * Tagbase.mdb (with the version number in the file name)
 
-### Step 4: Install the plugins by following instructions on the [Plugins Installation](HowToInstallPlugins.md) page ###
+### Step 4: Install the plugins by following instructions on the [[Plugins Installation|HowToInstallPlugins]] page ###
 
 Plugins are recommended for Tagbase's full functionality for visualization and data analysis. They do not impact at all the core database features.
 
-  * [Plugins Installation](HowToInstallPlugins.md)
-  * [Handling "Missing References" error](ArticleMissingRefs.md)
+  * [[Plugins Installation|HowToInstallPlugins]]
+  * [[Handling "Missing References" error|ArticleMissingRefs]]
 
 ### Step 5: Know your data files - preparation for import ###
 
@@ -45,7 +43,7 @@ Plugins are recommended for Tagbase's full functionality for visualization and d
 
   * The other tag is pretty straightforward, it's a transmitted PAT tag with a serial number or `TagCode` - ABC0719 (`mytag2.xls`).
 
-  * You can refer to **[Preparing for import](ArticlePrepareImport.md)** and **[Working with Wildlife Computers DAP/GPE](ArticleWcDap.md)** for detailed descriptions on what tag output file formats are supported.
+  * You can refer to **[[Preparing for import|ArticlePrepareImport]]** and **[[Working with Wildlife Computers DAP/GPE|ArticleWcDap]]** for detailed descriptions on what tag output file formats are supported.
 
 ### Step 6: Understand the batch job file (.xls) which tells Tagbase what you want to import ###
 
@@ -53,9 +51,9 @@ Plugins are recommended for Tagbase's full functionality for visualization and d
 
   * Open it up and see if you can understand how each record is prepared.
 
-  * Use **[Importing data](ArticleImport.md)** to help you. You can model your own batch job file using this as an example.
+  * Use **[[Importing data|ArticleImport]]** to help you. You can model your own batch job file using this as an example.
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportJob1.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportJob1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/ImportJob1.jpg)
 
 ### Step 7: Start Tagbase ###
 
@@ -77,12 +75,12 @@ We recommend a simplified Trust Center/ Security setting in Office 2007-2013 to 
   * Hit the **Go** button
   * See also **[The Form Navigation Tool](ArticleNavigation.md)**
 
-![http://tagbase.googlecode.com/svn/trunk/images/FormNavigate.jpg](http://tagbase.googlecode.com/svn/trunk/images/FormNavigate.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/FormNavigate.jpg)
 
 ### Step 9: Follow the 3-step instructions on the `Batch_Import_TagData` to guide your import. ###
 
 1. Locate the batch job file using the standard Windows Browse-To dialog:
-> `C:\Tagbase\tagfiles\simulated\TagBaseBatchJob.xls`
+  `C:\Tagbase\tagfiles\simulated\TagBaseBatchJob.xls`
 
 2. Inspect the records that are loaded
 
@@ -90,7 +88,7 @@ We recommend a simplified Trust Center/ Security setting in Office 2007-2013 to 
 
 When completed, a message like this will appear.
 
-![http://tagbase.googlecode.com/svn/trunk/images/ImportForm.jpg](http://tagbase.googlecode.com/svn/trunk/images/ImportForm.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/ImportForm.jpg)
 
 ### Step 10: Visualize the data using a plot form ###
 
@@ -106,40 +104,40 @@ When completed, a message like this will appear.
   * You can start asking "questions" about your data by setting up a query.
   * Query allows you to pull out specific information by filtering or aggregating (e.g. average/ min/ max)
   * You can interrogate data from a table and/ an existing query
-  * It is good time to familiarize yourself with the basic terminology of databases. Use **[Abbreviations and Terminology](ArticleTerms.md)** to guide you
-  * See **[Data tables and Relationships](ArticleTables.md)** to understand the data architecture of Tagbase. This will help you find all the information you need to construct your queries
-  * See **[Querying data](ArticleQuery.md)** to start mastering your query techniques
+  * It is good time to familiarize yourself with the basic terminology of databases. Use **[[Abbreviations and Terminology|ArticleTerms]]** to guide you
+  * See **[[Data tables and Relationships|ArticleTables]] ** to understand the data architecture of Tagbase. This will help you find all the information you need to construct your queries
+  * See **[[Querying data|ArticleQuery]]** to start mastering your query techniques
 
 ### Step 12: Export data from Tagbase ###
 There are two ways to export:
-  * Using the **[Export Form](ArticleExport.md)**
-  * Using **[native export capabilities of MS Access](ArticleExportNative.md)**
+  * Using the **[[Exporting data|ArticleExport]]**
+  * Using **[[Native export capabilities of Access|ArticleExportNative]]**
 
 ### Step 13: Import geolocation analysis results back into Tagbase ###
-  * Tagging often requires geo-correction of estimated positions of a fish, this is usually done with anlaysis routines in software like **[R](http://www.r-project.org/)**, Matlab etc. One set of popular routines is the Kalman filtering packages in R of [Ukfsst](http://www.soest.hawaii.edu/PFRP/reprints/lam_nielsen_sibert.pdf) and [Trackit](http://www.int-res.com/abstracts/meps/v419/p71-84/), developed by Anders Nielsen, Chi Hin Lam and John Sibert.
+  * Tagging often requires geo-correction of estimated positions of a fish, this is usually done with anlaysis routines in software like **[R](http://www.r-project.org/)**, Matlab etc. One set of popular routines is the Kalman filtering packages in R of [Ukfsst](https://github.com/positioning/kalmanfilter/wiki/ArticleUkfsst) and [Trackit](https://github.com/positioning/kalmanfilter/wiki/ArticleTrackit), developed by Anders Nielsen, Chi Hin Lam and John Sibert.
 
-  * Wildlife Computers software can also run Ukfsst and Trackit via the GPE2 software (even though the packages are not acknowledged to their original source). See **[Working with Wildlife Computers DAP/GPE](ArticleWcDap.md)** for details. Tagbase will import any results that are saved back to a `LightLoc.csv` file.
+  * Wildlife Computers software can also run Ukfsst and Trackit via the GPE2 software (even though the packages are not acknowledged to their original source). See **[[Working with Wildlife Computers DAP/GPE|ArticleWcDap]]** for details. Tagbase will import any results that are saved back to a `LightLoc.csv` file.
 
   * We recommend using the **[R](http://www.r-project.org/)** implementation where possible, since it is more flexible in terms of getting diagnostics of results and extracting data streams.
 
   * We also recommend you obtain a good understanding of any geolocation routines, since each of them does have assumptions and caution is needed to correctly intrepret the results. While being able to run geolocation correction with manufactuer software confers convenience, we may become careless in regarding geolocation routines as a push-button operation that requires no evaluation.
 
-  * Refer to **[Running and importing a geolocation analysis](ArticleGeolocate.md)** for a simplified run conducting geolocation analysis with [Trackit](http://www.int-res.com/abstracts/meps/v419/p71-84/) and importing the results back to Tagbase.
+  * Refer to **[[Running and importing a geolocation analysis|ArticleGeolocate]]** for a simplified run conducting geolocation analysis with [Trackit](http://www.int-res.com/abstracts/meps/v419/p71-84/) and importing the results back to Tagbase.
 
 ### Step 14: Interact with track and tag data on a map ###
 
   * You can interact with your tag data whenever you have track data.
 
-  * With **[Integrated Mapping](ArticleMap.md)** in Tagbase, you can extract and visualize data based on 1 or multiple positions.
+  * With **[[Integrated Mapping|ArticleMap]]** in Tagbase, you can extract and visualize data based on 1 or multiple positions.
 
   * Satellite imagery snapshots can also be downloaded across the web, on the fly to be viewed along with your data
 
 ### Step 15: Working with Ocean Data View (ODV) to visualize data export from Tagbase ###
 
-  * Tagbase **[exports](ArticleExport.md)** data as a plain text file (`OdvArc.txt` and `OdvWC.txt`) that can be read directly by [Ocean Data View](http://odv.awi.de).
+  * Tagbase **[[Exporting data|ArticleExport]]** data as a plain text file (`OdvArc.txt` and `OdvWC.txt`) that can be read directly by [Ocean Data View](http://odv.awi.de).
 
   * You can find an example exported file here:
-> `C:\Tagbase\tagfiles\simulated\export\`
+  `C:\Tagbase\tagfiles\simulated\export\`
 
   * You can download Ocean Data View [here](http://odv.awi.de/en/software/download/). We prefer ODV3 over the newer version for its simpler and more logical interface, although Tagbase's export can be utilized by all versions.
 
@@ -149,7 +147,7 @@ There are two ways to export:
 
   * We also provide you with a sample configuration for your ODV project. Browse to the 
 
-&lt;templates&gt;
+> `&lt;templates&gt;`
 
 **folder and look for this file:**
 
@@ -167,11 +165,11 @@ There are two ways to export:
 
 > `View` > `Load View` > Browse to `DefaultView.xview` to load
 
-![http://tagbase.googlecode.com/svn/trunk/images/odv.png](http://tagbase.googlecode.com/svn/trunk/images/odv.png)
+![](https://github.com/tagbase/tagbase/wiki/images/odv.png)
 
 ### Step 16: Delete data from a tag in Tagbase ###
 
-  * Via **[The Form Navigation Tool](ArticleNavigation.md)** (`Forms` > `NavigateForms`), select `Delete` from the **Operation** pull-down list
+  * Via **[[The Form Navigation Tool|ArticleNavigation]]** (`Forms` > `NavigateForms`), select `Delete` from the **Operation** pull-down list
   * Select `Delete_TagData` from the **Form** pull-down list.  Hit **Go**.
   * As always, read the on-screen **Instructions**
   * Show records through selecting through items in the list boxes
@@ -179,7 +177,7 @@ There are two ways to export:
   * Use Ctrl- or Shift- click to select multiple tags
   * Hit the garbage can button to delete
 
-![http://tagbase.googlecode.com/svn/trunk/images/DeleteForm.jpg](http://tagbase.googlecode.com/svn/trunk/images/DeleteForm.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/DeleteForm.jpg)
 
 ```
 Tips - this Delete form only removes tag data. If you wish to delete 
