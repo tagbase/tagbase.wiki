@@ -1,5 +1,3 @@
-
-
 # Tables #
 
 Here are the main groups of table that your data and metadata reside. This is useful to know when you are trying to set up your own queries, or modify the data.
@@ -46,6 +44,16 @@ Here are the main groups of table that your data and metadata reside. This is us
   * `WC_ObservationTypes` - contains description of ID fields used in Wildlife Computers DAP output csv e.g `MinMaxTemp`; `LightLocs`. Extra fields that are not in WC-AMP
   * `InterpolatedTimes` - contains interpolated Wildlife Computers location solar event times
 
+## Desert Star ##
+
+  * `Proc_DS_Daily` - contains daily summary of tag measurements and status
+  * `Proc_DS_FrequencyData` - table with depth histogram data. DS does not collect temperature histograms
+  * `Proc_DS_Location` - table with geolocation data used in SeaTrack 
+  * `Proc_DS_TimeSeriesHRA` - table with time series data for acceleration 
+  * `Proc_DS_Observations` - table with normalized table to hold various pieces of Desert Star SeaTag observations
+  * `DS_ObservationTypes` - table with description of ID fields used in Desert Star SeaTag. Mainly HRA data    
+  * `DS_MeasurementRates` - table with measurement rates of different SeaTag packets, depending on sampling rate of data acquistion 
+  
 ```
 Tips -
 WC DAP software output many pieces of information that may not be routinely
@@ -68,7 +76,7 @@ are being stored.
 
 ### If you want to know the details about any of the above tables, you can select that table and click **Design** ###
 
-![http://tagbase.googlecode.com/svn/trunk/images/TablesDesign.jpg](http://tagbase.googlecode.com/svn/trunk/images/TablesDesign.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/TablesDesign.jpg)
 
 And a detailed list of fields with their descriptions will be shown
 
@@ -86,7 +94,7 @@ These two tables are linked by the `FishID` field, which any individual fish you
 
 This way, metadata can be added to the **`FishInfo`** table or new tables that are linked to the **`FishInfo`** table; while, tag data are related back to an individual fish through **`TagInfo`**.
 
-![http://tagbase.googlecode.com/svn/trunk/images/TablesRelate1.jpg](http://tagbase.googlecode.com/svn/trunk/images/TablesRelate1.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/TablesRelate1.jpg)
 
 ### Example Case: Modify the species information of a newly imported fish ###
 
@@ -95,22 +103,22 @@ When you have imported a new tag from a new fish using the _Batch\_Import\_TagDa
 
 This `SpeciesTSN` corresponds to a record in the **`SpeciesInfo`** table. Open the table and you can find a record for `SpeciesTSN` = -999. Obviously, you may want to describe your species better than "Generic fish". So you can add a new record in this table, such as the below example.
 
-![http://tagbase.googlecode.com/svn/trunk/images/TablesRelate2.jpg](http://tagbase.googlecode.com/svn/trunk/images/TablesRelate2.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/TablesRelate2.jpg)
 
 Now, go back to the **`FishInfo`** table, and enter the new `SpeciesTSN` with a value, 159903 for `FishID` = 8, and your fish will be associated with "White Shark" instead. That's it!
 
-![http://tagbase.googlecode.com/svn/trunk/images/TablesRelate3.jpg](http://tagbase.googlecode.com/svn/trunk/images/TablesRelate3.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/TablesRelate3.jpg)
 
 
 ## 2. **`TagInfo`** table <- -> All downstream data tables ##
 
 Data from a tag file are stored in multiple tables, for example, for an archival tag, the depth-temperature-light time series data are stored in one table, while the location estimates are stored in another. **`TagInfo`** table connects all these data tables together through the `TagID` field. Every individual tag you import will have a unique `TagID` (a number), and all the data for that particular tag will be associated with the unique `TagID`. In this way, data that belong to one tag can be obtained from different data tables using its `TagID`.
 
-![http://tagbase.googlecode.com/svn/trunk/images/TablesRelate4.jpg](http://tagbase.googlecode.com/svn/trunk/images/TablesRelate4.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/TablesRelate4.jpg)
 
 ### If you want to know all the relationships in Tagbase, you can bring up the Relationships diagram by using the toolbar button, as shown below: ###
 
-![http://tagbase.googlecode.com/svn/trunk/images/TablesRelate5.jpg](http://tagbase.googlecode.com/svn/trunk/images/TablesRelate5.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/TablesRelate5.jpg)
 
 For more recent versions of Access, you can get that from:
 

@@ -31,7 +31,7 @@ And follow the instructions here to set up your SQL server:
   * For more information on SQL Server Management Studio, find out [here](http://msdn.microsoft.com/en-us/library/ms174173.aspx)
 
 
-> # Useful links #
+# Useful links #
 
   * http://www.ehow.com/video_4982928_using-query-builder-sql-server.html
   * http://msdn.microsoft.com/en-us/library/hh302874(v=sql.105).aspx
