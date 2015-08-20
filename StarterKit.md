@@ -80,7 +80,7 @@ We recommend a simplified Trust Center/ Security setting in Office 2007-2013 to 
 ### Step 9: Follow the 3-step instructions on the `Batch_Import_TagData` to guide your import. ###
 
 1. Locate the batch job file using the standard Windows Browse-To dialog:
-  `C:\Tagbase\tagfiles\simulated\TagBaseBatchJob.xls`
+>  `C:\Tagbase\tagfiles\simulated\TagBaseBatchJob.xls`
 
 2. Inspect the records that are loaded
 
@@ -137,7 +137,7 @@ There are two ways to export:
   * Tagbase **[[Exporting data|ArticleExport]]** data as a plain text file (`OdvArc.txt` and `OdvWC.txt`) that can be read directly by [Ocean Data View](http://odv.awi.de).
 
   * You can find an example exported file here:
-  `C:\Tagbase\tagfiles\simulated\export\`
+>  `C:\Tagbase\tagfiles\simulated\export\`
 
   * You can download Ocean Data View [here](http://odv.awi.de/en/software/download/). We prefer ODV3 over the newer version for its simpler and more logical interface, although Tagbase's export can be utilized by all versions.
 
