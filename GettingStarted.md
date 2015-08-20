@@ -18,8 +18,8 @@ Tagbase is ideal for
 
 
 ### If you come across any error messages of problems, refer to ###
-    1. [How to install plugins](HowToInstallPlugins.md) to set up the additional plugins correctly
-    1. [Handling "Missing References" error](ArticleMissingRefs.md) to ensure the correct libraries are referenced
+1. [How to install plugins](HowToInstallPlugins.md) to set up the additional plugins correctly
+1. [Handling "Missing References" error](ArticleMissingRefs.md) to ensure the correct libraries are referenced
 
 ### Start using Tagbase right away with our StarterKit ###
 
