@@ -1,7 +1,3 @@
-
-
-# Tagbase Plugins #
-
 ## Plugins are _OPTIONAL_. The core functions of Tagbase will work without any of them ##
 
 If you decide to bypass the plugins, refer to [here](ArticleMissingRefs.md) to remove the missing references from the database, which are the following:
@@ -9,7 +5,7 @@ If you decide to bypass the plugins, refer to [here](ArticleMissingRefs.md) to r
   * `MapWinGIS` Components
   * Microsoft Internet Transfer Control 6.0 (SP4)
 
-### A zip file containing all required plugins is available [here](http://tagbase.googlecode.com/svn/trunk/files/plugins.zip). ###
+### A zip file containing all required plugins is available [here](http://raw.githubusercontent.com/tagbase/tagbase/master/files/plugins.zip). ###
 
 
 ## 1. `wget.exe` ##
@@ -27,21 +23,16 @@ We currently only support `MapWinGis 4.7`. The newer versions involve code chang
 
 There are two ways you can install:
 
-  * **1. [Use the installer](http://mapwingis.codeplex.com/releases/view/70023)**
-
-```
-Which installer to use?
-
-  * MapWinGIS47SRa-x86-Setup.exe - For Microsoft Office 2000, 2003, 2007, 2010, 2013 (32-bit)
+  * **[Use the installer](http://mapwingis.codeplex.com/releases/view/70023)**
   
-  * MapWinGIS447SRa-x64-Setup.exe - For Microsoft Office 2010, 2013 (64-bit) only
-```
+  1. MapWinGIS47SRa-x86-Setup.exe - For Microsoft Office 2000, 2003, 2007, 2010, 2013 (32-bit)
+  1. MapWinGIS447SRa-x64-Setup.exe - For Microsoft Office 2010, 2013 (64-bit) only
 
-  * 2. Or, follow instructions below if you download our [zip](http://tagbase.googlecode.com/svn/trunk/files/plugins.zip) file posted above
+  * Or, follow instructions below if you download our [zip](http://raw.githubusercontent.com/tagbase/tagbase/master/files/plugins.zip) file posted above
 
-  * Step A: Unzip `MapWinGIS47SRa-x86.zip` into `C:\MapWindow`
+    Step A: Unzip `MapWinGIS47SRa-x86.zip` into `C:\MapWindow`
 
-  * Step B: Go to "Start" menu and hit "Run" to run command prompt, execute the following line,
+    Step B: Go to "Start" menu and hit "Run" to run command prompt, execute the following line,
 
 > `regsvr32.exe "C:\MapWindow\MapWinGIS.ocx"`
 
@@ -54,17 +45,17 @@ For a Windows 7 (64-bit) system, your steps are as follows:
 
   * Step C: Run command prompt as "Administrator" by clicking CTRL + SHIFT + ENTER (instead of just ENTER)
 
-> ![http://tagbase.googlecode.com/svn/trunk/images/install-cmd-win7-64.jpg](http://tagbase.googlecode.com/svn/trunk/images/install-cmd-win7-64.jpg)
+![](https://github.com/tagbase/tagbase/wiki/images/install-cmd-win7-64.jpg)
 
   * Step D: Change directory to the following folder, by typing
 
-> `cd \windows\syswow64`
+`cd \windows\syswow64`
 
   * Step E: Register the control the same way as above
 
-> `regsvr32.exe "C:\MapWindow\MapWinGIS.ocx"`
+`regsvr32.exe "C:\MapWindow\MapWinGIS.ocx"`
 
-## 3. `XtrFun.dll` ##
+## 3. `XtrFun.dll` (Only for 32-bit Windows and Office) ##
 #### http://www.xlxtrfun.com/XlXtrFun/XlXtrFun.htm ####
 #### Purpose - Curve-fitting, interpolation of 2-dimensional and 3-dimensional data ####
 
@@ -80,9 +71,9 @@ MapWindow (when "Interpolate missing days" box is checked).
 We are trying to look for an alternative.
 ```
 
-## 4. `MSINET.OCX` ##
-### _(No longer needed in Tagbase 4.9 or later)_ ###
-#### http://tagbase.googlecode.com/svn/trunk/files/MSINET.zip ####
-#### Purpose - Microsoft Internet transfer protocol and ActiveX control ####
+#### 4. `MSINET.OCX` ####
+##### _(No longer needed in Tagbase 4.9 or later)_ #####
+###### http://raw.githubusercontent.com/tagbase/tagbase/master/files/MSINET.zip ######
+###### Purpose - Microsoft Internet transfer protocol and ActiveX control ######
 
 Move/Copy to location - `C:\WINDOWS\system32`

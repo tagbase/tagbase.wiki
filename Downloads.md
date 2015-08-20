@@ -1,6 +1,6 @@
-You can download the latest Tagbase on this page. This page is created as Google has phased out the Downloads page, which was much easier than this. But oh well, they have reasons we don't understand.
+You can download the latest Tagbase on this page.
 
-# [Download the latest version](http://tagbase.googlecode.com/svn/trunk/files/Tagbase4-9.zip) #
+# [Download the latest version](http://raw.githubusercontent.com/tagbase/tagbase/master/files/Tagbase4-9.zip) #
 
 ```
 
@@ -19,6 +19,3 @@ Release notes: Enhanced compatibility with Erddap products in MapWindow.
 
 This is where you want to be: http://code.google.com/p/tagbase/downloads/list
 
-### [What's next](GettingStarted.md) ###
-
-Start using Tagbase with help from GettingStarted
