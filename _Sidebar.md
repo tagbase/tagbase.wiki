@@ -3,8 +3,9 @@
   * [[Learn About Our Vision!|OurVision]]
   
 **Installation**
-  * [[Downloads|Downloads]]
+  * [[Downloads]]
   * [[Plugins Installation|HowToInstallPlugins]]
+  * [[Upgrade]]
 
 **Starter**  
   * [[Getting Started|GettingStarted]]
