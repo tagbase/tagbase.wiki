@@ -63,6 +63,7 @@ Otherwise, any time series data won't be available in your output files
   1. All files must have a header line (header line does not have to be the first line in the file, although recommended)
 
 #### For Lotek Wireless (using Viewer2000) ####
+  * `File` > `Open` > `Generate CSV for Day Log and Time Series` is checked
   * File #1 is the time series file (e.g. `.BIN.TimeSeries.csv`)
   * File #2 is the day log file (e.g. `.BIN.DayLog.csv`) with location data
 
