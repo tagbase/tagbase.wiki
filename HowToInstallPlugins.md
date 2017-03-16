@@ -11,8 +11,7 @@ If you decide to bypass the plugins, refer to [here](ArticleMissingRefs.md) to r
 
 
 ## 1. `wget.exe` ##
-#### http://www.gnu.org/software/wget ####
-#### http://users.ugent.be/~bpuype/wget ####
+#### https://eternallybored.org/misc/wget/ ####
 #### Purpose - Download files across the Internet ####
 
 Move/Copy to location - `C:\Windows`
